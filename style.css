@@ -942,4 +942,26 @@ body {
 .brand-hero .pill-tag {
   display: inline-block;
   margin-bottom: 14px;
+}/* Cover Foto Pas Mengikuti Rasio Gambar (Tanpa Ruang Kosong Atas/Bawah) */
+.full-cover {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  aspect-ratio: 3 / 4;
+  min-height: unset;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px 16px;
+  position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cover-1 {
+  background: #0a0a0a url('images/img-1.jpeg') center/cover no-repeat;
+}
+
+.cover-2 {
+  background: #111111 url('images/img-2.jpeg') center/cover no-repeat;
 }
